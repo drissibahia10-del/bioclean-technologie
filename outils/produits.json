@@ -1,0 +1,526 @@
+[
+  {
+    "slug": "alka-net-detergent-alcalin",
+    "nom": "ALKA NET Détergent alcalin",
+    "marque": "ALKA NET",
+    "cat": "laiterie-et-fromagerie",
+    "ugs": "BCTA-7914",
+    "pdf": "ALKA_NET",
+    "modele": "A",
+    "titre": "Détergent alcalin concentré pour laiteries et fromageries",
+    "texte": "Élimine les protéines, les matières grasses et les résidus de caillé des installations laitières et fromagères.",
+    "domaine": "Circuits NEP / CIP, cuves et équipements compatibles ; nettoyage manuel.",
+    "utilisation": "Nettoyage alcalin avant détartrage et désinfection. Ce détergent ne remplace pas un désinfectant. Rinçage complet à l’eau potable avant reprise de production.",
+    "cond": "25 L",
+    "hd": "2026/02/25-L-ALKA-NET-808x1024.png"
+  },
+  {
+    "slug": "chloro-det-detergent-acide-a-base-dacide-chlorhydrique",
+    "nom": "CHLORO DET Détergent acide à base d’acide chlorhydrique",
+    "marque": "CHLORO DET",
+    "cat": "laiterie-et-fromagerie",
+    "ugs": "BCTA-7915",
+    "pdf": "CHLORO_DET",
+    "modele": "A",
+    "titre": "Détergent acide détartrant et désincrustant",
+    "texte": "Formulé pour éliminer la pierre de lait, le tartre et les dépôts minéraux des ateliers laitiers et fromagers.",
+    "domaine": "Moules, claies, bacs et faisselles en matériaux compatibles.",
+    "utilisation": "Complète le nettoyage alcalin dans un programme alterné. Vérifier les restrictions d’emploi sur inox. Rinçage complet à l’eau potable. Ne jamais mélanger à un produit chloré ou alcalin.",
+    "cond": "25 L",
+    "hd": "2026/02/CHLORO-DET-25-L-808x1024.png"
+  },
+  {
+    "slug": "nitro-clean-detergent-acide-a-base-dacide-nitrique",
+    "nom": "NITRO CLEAN Détergent acide à base d’acide nitrique",
+    "marque": "NITRO CLEAN",
+    "cat": "laiterie-et-fromagerie",
+    "ugs": "BCTA-7916",
+    "pdf": "NITRO_CLEAN",
+    "modele": "A",
+    "titre": "Détergent acide pour les installations laitières en inox",
+    "texte": "À base d’acide nitrique, destiné à éliminer la pierre de lait et le tartre dans les installations laitières et fromagères.",
+    "domaine": "Circuits NEP / CIP, cuves et échangeurs en inox compatibles.",
+    "utilisation": "Utiliser dans un programme alterné avec un nettoyage alcalin, en respectant les rinçages intermédiaires et le rinçage final à l’eau potable.",
+    "cond": "25 L",
+    "hd": "2026/02/NITRO-CLEAN-25L-808x1024.png"
+  },
+  {
+    "slug": "oxipera",
+    "nom": "OXIPERA",
+    "marque": "OXIPERA",
+    "cat": "laiterie-et-fromagerie",
+    "ugs": "BCTA-8015",
+    "pdf": "OXIPERA",
+    "modele": "A",
+    "titre": "Désinfectant oxydant pour laiteries et fromageries",
+    "texte": "À base d’acide peracétique, destiné à la désinfection terminale des équipements et circuits laitiers.",
+    "domaine": "Cuves, tanks, équipements et circuits NEP / CIP compatibles.",
+    "utilisation": "Appliquer après nettoyage complet et rinçage. Utilisation en circulation, pulvérisation ou immersion selon le protocole validé. Rinçage à l’eau potable avant reprise de production.",
+    "cond": "25 L",
+    "hd": "2026/02/OXIPERA-25-L-808x1024.png"
+  },
+  {
+    "slug": "pro-quat-desinfectant-a-base-de-sel-dammonium-quaternaire",
+    "nom": "PRO QUAT Désinfectant à base de sel d’ammonium quaternaire",
+    "marque": "PRO QUAT",
+    "cat": "laiterie-et-fromagerie",
+    "ugs": "BCTA-7913",
+    "pdf": "PRO_QUAT",
+    "modele": "A",
+    "titre": "Désinfectant pour surfaces, équipements et locaux",
+    "texte": "À base d’ammoniums quaternaires, destiné à l’hygiène des locaux des laiteries et fromageries.",
+    "domaine": "Sols, murs, plans de travail, chambres froides et salles de traite compatibles.",
+    "utilisation": "Appliquer sur surface nettoyée et rincée. Maintenir la surface humide pendant le temps de contact prescrit. Rincer les surfaces en contact avec le lait ou les denrées.",
+    "cond": "25 L",
+    "hd": "2026/02/PRO-QUAT-25-L-808x1024.png"
+  },
+  {
+    "slug": "detergent-alcalin",
+    "nom": "TEX-CLEAN",
+    "marque": "TEX-CLEAN",
+    "cat": "laiterie-et-fromagerie",
+    "ugs": "BCTA-7175",
+    "pdf": "TEX_CLEAN",
+    "modele": "A",
+    "titre": "Détergent alcalin pour textiles fromagers",
+    "texte": "Destiné au lavage industriel des toiles d’égouttage, sacs en tissu et sangles de pressage ; aide à éliminer les graisses laitières et résidus protéiques.",
+    "domaine": "Lavage en machine, trempage ; moules et textiles compatibles des fromageries.",
+    "utilisation": "Respecter le protocole de lavage et la compatibilité des fibres. Ne pas appliquer sur textile sec ni sur laine ou soie. Rinçage abondant avant réutilisation.",
+    "cond": "25 L",
+    "hd": "2026/02/TEX-CLEAN-25-L-808x1024.png"
+  },
+  {
+    "slug": "detergent-acide",
+    "nom": "TEXTIL-PURE",
+    "marque": "TEXTIL-PURE",
+    "cat": "laiterie-et-fromagerie",
+    "ugs": "BCTA-7174",
+    "pdf": "TEXTIL_PURE",
+    "modele": "A",
+    "titre": "Désinfectant pour textiles et équipements fromagers",
+    "texte": "Désinfectant oxydant à base d’acide peracétique, destiné à la désinfection finale après lavage des textiles fromagers.",
+    "domaine": "Toiles d’égouttage, sacs en tissu, moules, tanks et circuits compatibles.",
+    "utilisation": "Appliquer après lavage et rinçage complet, avec une solution préparée selon la notice. Ne jamais mélanger à TEX-CLEAN. Rinçage final à l’eau potable.",
+    "cond": "25 L",
+    "hd": "2026/02/TEXTIL-PURE-25-L-808x1024.png"
+  },
+  {
+    "slug": "aquabiocide",
+    "nom": "AQUABIOCIDE",
+    "marque": "AQUABIOCIDE",
+    "cat": "traitement-des-eaux",
+    "ugs": "BCTA-7647",
+    "pdf": "AQUABIOCIDE",
+    "modele": "B",
+    "titre": "Désinfectant pour le traitement des eaux et des réseaux",
+    "texte": "À base d’acide peracétique, destiné à l’hygiène des canalisations, réservoirs et installations d’eau compatibles, notamment en élevage.",
+    "domaine": "Traitement des eaux — équipements, matériaux et usages compatibles selon la notice.",
+    "utilisation": "Distinguer le traitement de l’eau et le traitement choc des installations. Toute application sur eau d’abreuvement doit suivre un protocole spécifique ; aucun animal ne doit boire une solution de traitement choc.",
+    "hd": "2026/02/AQUABIOCIDE25L-808x1024.png"
+  },
+  {
+    "slug": "alka-pro-clean-detergent-alcalin-moussant",
+    "nom": "ALKA PRO CLEAN – Détergent alcalin moussant",
+    "marque": "ALKA PRO CLEAN",
+    "cat": "veterinaire",
+    "ugs": "BCTA-7912",
+    "pdf": "ALKA_PRO_CLEAN",
+    "modele": "A",
+    "titre": "Détergent alcalin moussant pour le secteur vétérinaire",
+    "texte": "Élimine les souillures organiques des bâtiments et du matériel d’élevage avant désinfection.",
+    "domaine": "Bâtiments d’élevage, matériel et installations vétérinaires compatibles.",
+    "utilisation": "Procéder au nettoyage, puis au rinçage avant l’application du désinfectant. Ne remplace pas un désinfectant. Ne pas appliquer en présence d’animaux.",
+    "cond": "1 L, 5 L et 25 L",
+    "hd": "2026/02/ALKA-PRO-CLEAN-25-L-819x1024.png"
+  },
+  {
+    "slug": "desintex-desinfectant-multi-usages",
+    "nom": "DESINTEX – Désinfectant multi-usages",
+    "marque": "DESINTEX",
+    "cat": "veterinaire",
+    "ugs": "BCTA-7569",
+    "pdf": "DESINTEX",
+    "modele": "A",
+    "titre": "Désinfectant oxydant multi-usages pour le secteur vétérinaire",
+    "texte": "À base d’acide peracétique et de peroxyde d’hydrogène, destiné à la désinfection des installations d’élevage.",
+    "domaine": "Bâtiments, matériel, véhicules de transport et équipements d’abattoir compatibles.",
+    "utilisation": "Appliquer sur des surfaces préalablement nettoyées et rincées, avec une solution préparée selon la notice et le protocole du site.",
+    "cond": "1 L, 5 L et 25 L",
+    "hd": "2026/02/DESINTEX-25-L-819x1024.png"
+  },
+  {
+    "slug": "deter-acid-detergent-acide",
+    "nom": "DETER-ACID Détergent acide",
+    "marque": "DETER-ACID",
+    "cat": "veterinaire",
+    "ugs": "BCTA-7568",
+    "pdf": "DETER-ACID",
+    "modele": "A",
+    "titre": "Détergent acide détartrant pour les élevages",
+    "texte": "Destiné à éliminer le tartre, le calcaire, la rouille et les dépôts minéraux des équipements d’élevage.",
+    "domaine": "Abreuvoirs, réseaux d’eau, salles de traite et matériel compatibles.",
+    "utilisation": "Prépare les surfaces à la désinfection après rinçage. Ne remplace pas un désinfectant. Ne jamais utiliser en présence d’animaux ni mélanger à un produit chloré ou alcalin.",
+    "cond": "1 L, 5 L et 25 L",
+    "hd": "2026/02/25-L-DETER-ACID-819x1024.png"
+  },
+  {
+    "slug": "bio-pera-clean",
+    "nom": "BIO-PERA CLEAN",
+    "marque": "BIO-PERA CLEAN",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7152",
+    "pdf": "BIO_PERA_CLEAN",
+    "modele": "libre",
+    "titre": "Nettoyant désinfectant non moussant pour l’industrie agroalimentaire",
+    "texte": "BIO-PERA CLEAN est destiné aux surfaces, équipements et circuits NEP / CIP compatibles, selon un protocole adapté. Bidon de 25 litres.",
+    "corps": [
+      [
+        "p",
+        "**BIO-PERA CLEAN** est un produit professionnel à base d’acide peracétique, destiné aux opérations d’hygiène des équipements, surfaces et circuits de l’industrie agroalimentaire. Sa formulation associe une action nettoyante et désinfectante dans le cadre d’un protocole d’utilisation adapté."
+      ],
+      [
+        "h3",
+        "Domaines d’application"
+      ],
+      [
+        "p",
+        "Destiné aux professionnels de la biscuiterie, pâtisserie, chocolaterie, confiserie, ainsi qu’aux ateliers de transformation agroalimentaire."
+      ],
+      [
+        "p",
+        "Applications sur équipements et matériaux compatibles : convoyeurs, moules, plans de travail, cuves et circuits de nettoyage en place **NEP / CIP**."
+      ],
+      [
+        "h3",
+        "Les atouts du produit"
+      ],
+      [
+        "ul",
+        [
+          "**Formulation non moussante**, adaptée aux opérations en circuit.",
+          "**Totalement miscible à l’eau**, pour la préparation des solutions d’utilisation.",
+          "**Polyvalence d’application** sur les surfaces et équipements compatibles.",
+          "**Accompagnement technique** pour adapter le protocole aux contraintes de votre installation."
+        ]
+      ],
+      [
+        "h3",
+        "Utilisation"
+      ],
+      [
+        "p",
+        "La dilution, la température, le temps de contact et les modalités de rinçage doivent être définis selon l’application, les salissures et les performances validées."
+      ],
+      [
+        "p",
+        "Respecter la notice d’utilisation et le protocole approuvé pour votre installation. Notre service technique vous accompagne dans le choix des conditions d’emploi."
+      ],
+      [
+        "h3",
+        "Conditionnement"
+      ],
+      [
+        "p",
+        "**Bidon de 25 litres — Usage professionnel uniquement.**"
+      ],
+      [
+        "h3",
+        "Sécurité et stockage"
+      ],
+      [
+        "p",
+        "Produit concentré acide et oxydant. Porter les équipements de protection adaptés et assurer une ventilation suffisante. Ne pas mélanger avec d’autres produits."
+      ],
+      [
+        "p",
+        "Conserver dans son emballage d’origine, conformément aux instructions de stockage. Consulter la **fiche de données de sécurité (FDS)** avant utilisation."
+      ],
+      [
+        "h3",
+        "Besoin d’un conseil ou d’un devis ?"
+      ],
+      [
+        "p",
+        "Contactez notre équipe pour obtenir la documentation technique, la FDS et une recommandation adaptée à votre activité."
+      ]
+    ],
+    "hd": "2026/02/Bidon-industriel-blanc-BIO-PERA-CLEAN-25L5-808x1024.png"
+  },
+  {
+    "slug": "degraissant-rad-78",
+    "nom": "Dégraissant RAD 78",
+    "marque": "DÉGRAISSANT RAD 78",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7153",
+    "pdf": "DEGRAISSANT_RAD_78",
+    "modele": "B",
+    "titre": "Dégraissant professionnel pour machines et surfaces",
+    "texte": "Destiné à éliminer les graisses animales et végétales, cuites et recuites, des machines et surfaces compatibles.",
+    "utilisation": "Application manuelle, pulvérisation, mousse ou trempage selon la notice. Adapter le protocole aux dépôts et rincer selon l’usage.",
+    "hd": "2026/02/Bidon-bleu-DEGRAISSANT-RAD78-25-L-808x1024.png"
+  },
+  {
+    "slug": "desi-cold-room",
+    "nom": "Desi Cold Room",
+    "marque": "DESI-COLD ROOM",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7155",
+    "pdf": "DESI_COLD_ROOM",
+    "modele": "B",
+    "titre": "Désinfectant pour chambres froides",
+    "texte": "Désinfectant oxydant à base d’acide peracétique, destiné à l’hygiène des chambres froides, entrepôts frigorifiques et camions isothermes compatibles.",
+    "utilisation": "Respecter les conditions d’emploi validées pour la température de l’installation, la préparation des surfaces et les modalités de rinçage.",
+    "hd": "2026/02/Jerrycan-blanc-DESI-COLD-ROOM-25-L-808x1024.png"
+  },
+  {
+    "slug": "desi-food",
+    "nom": "DESI-FOOD",
+    "marque": "DESI-FOOD",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7154",
+    "pdf": "DESI-FOOD",
+    "modele": "libre",
+    "titre": "Désinfectant professionnel pour les fruits et légumes",
+    "titreCorps": "DESI-FOOD",
+    "texte": "Destiné à la désinfection des fruits et légumes après leur nettoyage, selon les usages et conditions d’emploi validés.",
+    "corps": [
+      [
+        "p",
+        "**Désinfectant professionnel pour les fruits et légumes.** Destiné à la désinfection des fruits et légumes après leur nettoyage, selon les usages et conditions d’emploi validés."
+      ],
+      [
+        "h3",
+        "Domaines d’application"
+      ],
+      [
+        "p",
+        "Ateliers de transformation, stations de conditionnement et installations agroalimentaires adaptées."
+      ],
+      [
+        "h3",
+        "Utilisation"
+      ],
+      [
+        "p",
+        "Appliquer après nettoyage et rinçage selon le procédé validé : trempage, pulvérisation ou tunnel de lavage. Respecter la concentration, le temps de contact et les modalités de rinçage indiqués dans la notice et le protocole du site."
+      ],
+      [
+        "p",
+        "La dilution, la température, le temps de contact et les modalités de rinçage doivent respecter la notice et les performances validées pour l’application concernée."
+      ],
+      [
+        "h3",
+        "Précautions et stockage"
+      ],
+      [
+        "p",
+        "Usage professionnel uniquement. Consulter l’étiquette et la fiche de données de sécurité (FDS) avant utilisation. Porter les équipements de protection adaptés. Ne pas mélanger avec d’autres produits."
+      ],
+      [
+        "p",
+        "Conserver dans l’emballage d’origine fermé, conformément aux conditions de stockage indiquées dans la fiche technique et la FDS."
+      ],
+      [
+        "h3",
+        "Documentation et conseil"
+      ],
+      [
+        "p",
+        "Notre service technique vous accompagne dans le choix du protocole et du conditionnement adaptés."
+      ]
+    ],
+    "hd": "2026/02/Bidon-DESI-FOOD-blanc-25-L-808x1024.png"
+  },
+  {
+    "slug": "deter-ra-20",
+    "nom": "DÉTART RA 20",
+    "marque": "DÉTART RA 20",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7157",
+    "pdf": "DETART_RA_20_BCTA",
+    "modele": "C",
+    "titre": "Détartrant acide moussant pour les installations professionnelles",
+    "texte": "Destiné à éliminer le tartre et les dépôts minéraux des équipements et surfaces compatibles.",
+    "domaine": "Équipements, canalisations, circuits et surfaces compatibles de l’industrie agroalimentaire et des installations professionnelles.",
+    "utilisation": "Application par trempage, circulation ou aspersion selon la notice. Respecter les limites de température et la compatibilité des matériaux. Faire suivre toute application en milieu alimentaire d’un rinçage abondant à l’eau potable.",
+    "hd": "2026/02/Bidon-rouge-DETART-RA20-25L-808x1024.png"
+  },
+  {
+    "slug": "deter-ra-15",
+    "nom": "DETER RA 15",
+    "marque": "DETER RA 15",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7156",
+    "pdf": "DETER_RA_15",
+    "modele": "C",
+    "titre": "Détergent alcalin moussant pour les équipements et locaux professionnels",
+    "texte": "Destiné à éliminer les matières grasses, les protéines et les autres salissures organiques des surfaces et équipements compatibles.",
+    "domaine": "Équipements agroalimentaires, ateliers de transformation, locaux de stockage et matériel compatible.",
+    "utilisation": "Appliquer selon le procédé adapté : mousse, pulvérisation, nettoyage manuel ou circulation lorsque la notice le prévoit. Respecter la dilution et le temps d’action prescrits, puis rincer abondamment. Utiliser de l’eau potable pour les surfaces en contact avec les denrées alimentaires.",
+    "hd": "2026/02/Bidon-bleu-DETER-RA15-25-L-808x1024.png"
+  },
+  {
+    "slug": "epoxy-cleaner-ra21",
+    "nom": "EPOXY CLEANER RA 21",
+    "marque": "EPOXY CLEANER RA 21",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7158",
+    "pdf": "EPOXY_CLEANER_RA21",
+    "modele": "C",
+    "titre": "Nettoyant technique pour les surfaces en résine époxy et les outils compatibles",
+    "texte": "Destiné au nettoyage des sols et surfaces en résine époxy, ainsi que des outils souillés par des résidus de résine, selon leur compatibilité.",
+    "domaine": "Ateliers, sols techniques, outillage et surfaces compatibles des installations professionnelles.",
+    "utilisation": "Adapter l’utilisation, pure ou diluée, à la salissure et à la notice du produit. Effectuer un essai préalable sur une petite zone, appliquer, frotter si nécessaire, puis rincer pour éliminer les résidus.",
+    "hd": "2026/02/Bidon-bleu-25-L-Epoxy-Cleaner-808x1024.png"
+  },
+  {
+    "slug": "savon-neutre",
+    "nom": "HYGIA NEUTRE",
+    "marque": "HYGIA NEUTRE",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7169",
+    "pdf": "HYGIA_NEUTRE",
+    "modele": "C",
+    "titre": "Savon liquide pour le lavage des mains",
+    "texte": "Destiné au lavage des mains du personnel dans les environnements professionnels, notamment les ateliers agroalimentaires et la restauration collective.",
+    "domaine": "Postes de lavage des mains, zones de production, restauration collective et autres espaces professionnels adaptés.",
+    "utilisation": "Mouiller les mains, appliquer le savon et frotter soigneusement les paumes, le dos des mains, les espaces entre les doigts, les pouces et le pourtour des ongles. Rincer abondamment à l’eau potable, puis sécher avec un essuie-mains à usage unique.",
+    "precautions": "Usage externe uniquement. Éviter le contact avec les yeux. En cas de contact, rincer abondamment à l’eau. Ne pas avaler.",
+    "hd": "2026/02/Bidon-5L-compact-au-centre-1024x683.png"
+  },
+  {
+    "slug": "isoclean-70",
+    "nom": "Isoclean 70",
+    "marque": "ISOCLEAN 70",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7160",
+    "pdf": "ISOCLEAN_70",
+    "modele": "B",
+    "titre": "Nettoyant désinfectant à l’alcool prêt à l’emploi",
+    "texte": "À base d’alcool isopropylique, destiné aux surfaces et équipements compatibles lorsque l’apport d’eau doit être limité.",
+    "utilisation": "Respecter la notice et les précautions relatives aux produits alcooliques, la ventilation et l’éloignement des sources d’ignition.",
+    "hd": "2026/02/Jerrican-blanc-25-L-ISOCLEAN-70-1024x1024.png"
+  },
+  {
+    "slug": "legumax1",
+    "nom": "LEGUMAX CLEAN",
+    "marque": "LEGUMAX CLEAN",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7161",
+    "pdf": "LEGUMAX_CLEAN",
+    "modele": "C",
+    "titre": "Nettoyant professionnel pour les fruits et légumes",
+    "texte": "Destiné au lavage des fruits et légumes et à l’élimination des salissures de surface avant l’étape de désinfection prévue par le protocole.",
+    "domaine": "Industries agroalimentaires, stations de conditionnement, tunnels de lavage et restauration collective.",
+    "utilisation": "Utiliser par trempage, pulvérisation avec action mécanique ou tunnel de lavage selon la notice. Respecter la dilution et la durée prescrites. Terminer par un rinçage abondant à l’eau potable.",
+    "hd": "2026/02/Jerrican-bleu-cobalt-LEGUMAX-CLEAN-1024x1024.png"
+  },
+  {
+    "slug": "m-s-s-cleaner-desinfectant-raqc",
+    "nom": "M-S-S-CLEANER — Désinfectant RAQC",
+    "marque": "M-S-S CLEANER",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7163",
+    "pdf": "M-S-S-CLEANER_RAQC",
+    "modele": "B",
+    "titre": "Nettoyant désinfectant pour machines, sols et surfaces",
+    "texte": "Associe une action détergente et désinfectante à base d’ammoniums quaternaires pour les machines, sols et surfaces compatibles des ateliers agroalimentaires.",
+    "utilisation": "Adapter le protocole au niveau de salissure et à l’équipement. Respecter les concentrations, temps de contact et rinçages prescrits.",
+    "hd": "2026/02/Jerrican-blanc-25-L-M-S-S-Cleaner-1024x1024.png"
+  },
+  {
+    "slug": "oxypower",
+    "nom": "Oxypower",
+    "marque": "OXYPOWER",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7164",
+    "pdf": "OXYPOWER",
+    "modele": "B",
+    "titre": "Désinfectant oxydant pour surfaces et circuits",
+    "texte": "À base d’acide peracétique, destiné à la désinfection des lignes de production, équipements et circuits NEP / CIP compatibles.",
+    "utilisation": "Intégrer dans un protocole adapté à l’installation, après nettoyage préalable. Respecter dilution, température, temps de contact et rinçage prescrits.",
+    "hd": "2026/02/Bidon-industriel-Oxy-Power-25-L-1024x1024.png"
+  },
+  {
+    "slug": "oxypower-foam",
+    "nom": "OXYPOWER FOAM",
+    "marque": "OXYPOWER FOAM",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7917",
+    "pdf": "OXYPOWER_FOAM",
+    "modele": "B",
+    "titre": "Désinfectant moussant pour l’industrie agroalimentaire",
+    "texte": "À base d’acide peracétique, destiné à la désinfection des murs, cuves, équipements et grandes surfaces verticales compatibles.",
+    "utilisation": "Application en mousse selon le protocole validé du site. Respecter le nettoyage préalable, le temps de contact et les modalités de rinçage prescrits.",
+    "hd": "2026/02/Bidon-OXYPOWER-FOAM-blanc-25-L-1024x1024.png"
+  },
+  {
+    "slug": "quatilac",
+    "nom": "Quatilac",
+    "marque": "QUATILAC",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7166",
+    "pdf": "QUATILAC",
+    "modele": "B",
+    "titre": "Désinfectant prêt à l’emploi pour surfaces ouvertes",
+    "texte": "À base d’ammoniums quaternaires, destiné aux surfaces ouvertes et non poreuses des ateliers et locaux professionnels.",
+    "utilisation": "Utiliser selon la notice sur les surfaces préparées. Respecter le temps de contact et le rinçage prescrit, notamment pour le contact alimentaire.",
+    "hd": "2026/02/Bidon-desinfectant-25-L-a-etiquette-magenta-1024x1024.png"
+  },
+  {
+    "slug": "ranacidex-plus",
+    "nom": "RANACIDEX PLUS",
+    "marque": "RANACIDEX PLUS",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7167",
+    "pdf": "RANACIDEX_PLUS",
+    "modele": "C",
+    "titre": "Détergent acide moussant pour l’industrie agroalimentaire",
+    "texte": "Destiné à éliminer le tartre, la pierre de lait et les dépôts minéraux sur les surfaces et équipements compatibles.",
+    "domaine": "Industries laitières, ateliers de transformation alimentaire, équipements et circuits compatibles avec un nettoyage acide.",
+    "utilisation": "Utiliser selon le procédé et la dilution indiqués dans la notice. Respecter les rinçages intermédiaires après un nettoyage alcalin et effectuer un rinçage final à l’eau potable.",
+    "hd": "2026/02/Bidon-rouge-RANACIDEX-PLUS-1024x1024.png"
+  },
+  {
+    "slug": "gel-hydroalcoolique",
+    "nom": "RANALCOOL SUPERGEL Gel hydroalcoolique",
+    "marque": "RANALCOOL GEL",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7159",
+    "pdf": "RANALCOOL_GEL",
+    "modele": "C",
+    "titre": "Gel hydroalcoolique pour l’hygiène des mains",
+    "texte": "Destiné à l’hygiène des mains dans les environnements professionnels, selon les conditions d’emploi validées.",
+    "domaine": "Personnel des ateliers, zones de production et établissements compatibles avec les usages indiqués dans la notice.",
+    "utilisation": "Appliquer sur des mains propres et sèches. Répartir sur toutes les surfaces des mains et frictionner jusqu’au séchage complet. Respecter le temps de contact et les usages validés dans la documentation du produit.",
+    "precautions": "Usage externe uniquement. Produit inflammable : tenir à l’écart des flammes, des étincelles et des sources de chaleur. Ne pas avaler. Éviter le contact avec les yeux.",
+    "hd": "2026/07/Gamme-RANALCOOL-GEL-formats-25L-a-1L-1-1024x683.png"
+  },
+  {
+    "slug": "raya-cleaner-24",
+    "nom": "RAYA CLEANER RA 24",
+    "marque": "RAYA CLEANER RA 24",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7168",
+    "pdf": "RAYA_CLEANER_24",
+    "modele": "C",
+    "titre": "Nettoyant technique pour les plastiques et le PVC",
+    "texte": "Destiné à éliminer les salissures et les films gras des surfaces plastiques et du PVC compatibles.",
+    "domaine": "Équipements, menuiseries en PVC, éléments plastiques et surfaces compatibles des ateliers et installations professionnelles.",
+    "utilisation": "Effectuer un essai préalable sur une zone discrète. Appliquer selon la dilution et le temps de contact prescrits, frotter si nécessaire, puis rincer à l’eau claire.",
+    "hd": "2026/02/Bidon-RAYA-CLEANER-bleu-cobalt-1024x1024.png"
+  },
+  {
+    "slug": "steri-air",
+    "nom": "STERI AIR",
+    "marque": "STERI AIR",
+    "cat": "agro-alimentaire",
+    "ugs": "BCTA-7170",
+    "pdf": "STIRI_AIR",
+    "modele": "B",
+    "titre": "Produit pour désinfection des surfaces par voie aérienne",
+    "texte": "À base d’acide peracétique, destiné à une application par générateur dans le cadre d’un protocole de désinfection par voie aérienne.",
+    "utilisation": "Réservé au personnel formé, dans des locaux inoccupés. Le couple produit–appareil, la diffusion, le temps de contact, la ventilation et la réentrée doivent suivre un protocole validé.",
+    "hd": "2026/02/Jerrican-blanc-STIRI-AIR-25-L-1024x1024.png"
+  }
+]
