@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drissibahia10-del.github.io/bioclean-technologie/sitemap.xml
